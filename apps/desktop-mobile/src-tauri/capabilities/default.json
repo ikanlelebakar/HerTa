@@ -1,0 +1,45 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "HerTa main window: core APIs, opener, and scoped market-data HTTP access",
+  "windows": ["*"],
+  "permissions": [
+    "core:default",
+    "opener:default",
+    {
+      "identifier": "http:default",
+      "allow": [
+        { "url": "https://query1.finance.yahoo.com/*" },
+        { "url": "https://query2.finance.yahoo.com/*" },
+        { "url": "https://indodax.com/*" },
+        { "url": "https://api.coingecko.com/*" },
+        { "url": "https://pro-api.coingecko.com/*" },
+        { "url": "https://finnhub.io/*" },
+        { "url": "https://cdn.jsdelivr.net/*" },
+        { "url": "https://latest.currency-api.pages.dev/*" },
+        { "url": "https://api.frankfurter.app/*" },
+        { "url": "https://www.alphavantage.co/*" },
+        { "url": "https://api.twelvedata.com/*" },
+        { "url": "https://financialmodelingprep.com/*" },
+        { "url": "https://api.polygon.io/*" },
+        { "url": "https://www.ibkr.com/*" },
+        { "url": "https://ndcdyn.interactivebrokers.com/*" },
+        { "url": "https://gdcdyn.interactivebrokers.com/*" },
+        { "url": "https://ethereum-rpc.publicnode.com/*" },
+        { "url": "https://cloudflare-eth.com/*" },
+        { "url": "https://arbitrum-one-rpc.publicnode.com/*" },
+        { "url": "https://arb1.arbitrum.io/*" },
+        { "url": "https://base-rpc.publicnode.com/*" },
+        { "url": "https://mainnet.base.org/*" },
+        { "url": "https://polygon-bor-rpc.publicnode.com/*" },
+        { "url": "https://polygon-rpc.com/*" },
+        { "url": "https://optimism-rpc.publicnode.com/*" },
+        { "url": "https://mainnet.optimism.io/*" },
+        { "url": "https://bsc-rpc.publicnode.com/*" },
+        { "url": "https://bsc-dataseed.binance.org/*" },
+        { "url": "https://api.mainnet-beta.solana.com/*" },
+        { "url": "https://solana-rpc.publicnode.com/*" }
+      ]
+    }
+  ]
+}

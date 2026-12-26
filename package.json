@@ -1,0 +1,23 @@
+{
+  "name": "herta",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm --filter @herta/app dev",
+    "tauri": "pnpm --filter @herta/app tauri",
+    "test": "node tests/money.test.mts && node tests/amount-input.test.mts && vitest run tests/e2e-lifecycle.test.mts tests/targeted-fixes.test.mts && pnpm --filter @herta/core-engine exec vitest run && pnpm --filter @herta/database-sync exec vitest run && pnpm --filter @herta/importers-feeds exec vitest run && pnpm --filter @herta/plugin-sdk exec vitest run && pnpm --filter @herta/app exec vitest run",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:headed": "playwright test --headed",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck && pnpm --filter @herta/app exec tsc --noEmit -p ../../tsconfig.e2e.json",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "vitest": "^5.1.2"
+  }
+}
