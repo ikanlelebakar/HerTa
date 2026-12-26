@@ -3,7 +3,12 @@ dist/
 target/
 *.tsbuildinfo
 .DS_Store
-docs/
+docs/*
+!docs/DEVELOPMENT.md
+!docs/RELEASING.md
+!docs/SECURITY.md
+!docs/screenshots/
+!docs/screenshots/desktop-dashboard.png
 coverage/
 .vitest/
 graphify-out/
